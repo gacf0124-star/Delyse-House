@@ -12,4 +12,11 @@
  *
  * Các khóa này được phép công khai (Firebase thiết kế như vậy); quyền truy cập do cài đặt trong Firebase quyết định.
  */
-window.DELYSE_FIREBASE = null;
+window.DELYSE_FIREBASE = {
+  apiKey: "AIzaSyAipTIVzRRZV7u1sIlNXUPFGyRz1UjGnZ8",
+  authDomain: "delyse-house.firebaseapp.com",
+  projectId: "delyse-house",
+  storageBucket: "delyse-house.firebasestorage.app",
+  messagingSenderId: "729931987581",
+  appId: "1:729931987581:web:3d9526f000333521cf0f14"
+};
